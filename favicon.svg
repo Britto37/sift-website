@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="108" height="108">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5C7CFF"/>
+      <stop offset="1" stop-color="#2A3FD9"/>
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <rect x="18" y="18" width="72" height="72" rx="17" fill="url(#bg)"/>
+  </g>
+  <g id="foreground">
+    <!-- speech bubble -->
+    <path fill="#FFFFFF" d="M43,35h22a10,10 0 0 1 10,10v12a10,10 0 0 1 -10,10H47l-9.5,8.5a1.2,1.2 0 0 1 -2,-0.9V64.4A10,10 0 0 1 33,57V45a10,10 0 0 1 10,-10z"/>
+    <!-- three lines, shorter each time: messages being sifted -->
+    <path fill="#3D5AFE" d="M43,42h22a2,2 0 0 1 0,4H43a2,2 0 0 1 0,-4zM43,49h14a2,2 0 0 1 0,4H43a2,2 0 0 1 0,-4z"/>
+    <!-- the one that matters -->
+    <path fill="#FFB300" d="M43,56h6a2,2 0 0 1 0,4H43a2,2 0 0 1 0,-4z"/>
+  </g>
+</svg>
